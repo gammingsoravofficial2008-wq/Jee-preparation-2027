@@ -1,5 +1,5 @@
 name: jee_prep_app
-description: A JEE preparation mobile app.
+description: A jee preparation mobile app.
 publish_to: 'none'
 version: 1.0.0+1
 environment:
